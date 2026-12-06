@@ -16,6 +16,8 @@ jobs:
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
+      - name: Sprawdzamy wersję Python
+        run: python3 -V
 
       - name: Wyświetl aktualny katalog roboczy
         run: pwd
@@ -28,12 +30,3 @@ jobs:
 
       - name: Wyświetl listę plików po checkout
         run: ls -a
-
-      - name: Setup Python
-        uses: actions/setup-python@v7.1.0
-        with:
-          # Version range or exact version of Python or PyPy to use, using SemVer's version range syntax. Reads from .python-version if unset.
-          python-version: '3.16.0-alpha.2'
-
-      - name: Sprawdzamy wersję Python
-        run: python -V
