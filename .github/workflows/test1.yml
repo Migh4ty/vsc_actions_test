@@ -10,7 +10,7 @@ name: pierwszy_przeplyw
  #on:
  # schedule:
  #   - cron: '*/2 * * * *'
-
+#
 on:
   workflow_dispatch:
     inputs:
